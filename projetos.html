@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos desenvolvidos por Vitor Mendes.">
+    <title>Projetos | Vitor Mendes</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' fill='white' text-anchor='middle'%3EVM%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index.html" class="logo">
+            <span class="marca">VM</span>
+            <span class="nome">Vitor Mendes</span>
+        </a>
+
+        <nav id="menu">
+            <a href="index.html">Home</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="projetos.html" class="ativo">Projetos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <button id="menuMobile" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <section class="habilidades">
+
+        <div class="cabecalho-secao">
+            <span class="eyebrow">Projetos</span>
+            <h2>Meus Projetos</h2>
+            <p>Uma seleção de projetos práticos desenvolvidos durante meus estudos.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="capa-placeholder"><i class="fa-solid fa-boxes-stacked"></i></div>
+                <div class="conteudo-card">
+                    <h3>Sistema de Controle de Estoque</h3>
+                    <p>
+                        Projeto desenvolvido utilizando Java POO para controle de produtos,
+                        edição de estoque e gerenciamento de vendas.
+                    </p>
+                    <a href="https://github.com/vitorrDEV/sistema-estoque-java" class="botao" target="_blank" rel="noopener">
+                        Ver Código
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+        <div class="capa-placeholder"><i class="fa-solid fa-chart-pie"></i></div>
+        <div class="conteudo-card">
+            <h3>Dashboard Power BI</h3>
+            <p>
+                Dashboard desenvolvido para análise de indicadores e visualização de
+                dados industriais, auxiliando na tomada de decisão.
+            </p>
+            <button type="button" class="botao" onclick="abrirModal('img/powerbi.png')">
+                Ver Dashboard
+            </button>
+        </div>
+    </div>
+
+            <div class="card">
+                <div class="capa-placeholder"><i class="fa-solid fa-book"></i></div>
+                <div class="conteudo-card">
+                    <h3>Sistema de Biblioteca (Java)</h3>
+                    <p>
+                        Sistema desenvolvido em Java para gerenciamento de uma biblioteca,
+                        permitindo cadastro e controle de livros e usuários utilizando POO.
+                    </p>
+                    <a href="https://github.com/vitorrDEV/sistema-biblioteca-java" class="botao" target="_blank" rel="noopener">
+                        Ver Código
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="capa-placeholder"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="conteudo-card">
+                    <h3>Portfólio Responsivo</h3>
+                    <p>
+                        Website responsivo criado com HTML5, CSS3 e JavaScript seguindo boas
+                        práticas de desenvolvimento Front-End.
+                    </p>
+                    <a href="index.html" class="botao">Ver Projeto</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="resumo">
+
+        <h2>Tecnologias Utilizadas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 — Desenvolvido por <strong>Vitor Mendes</strong></p>
+    </footer>
+
+    <button id="topo" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="modal" class="modal" onclick="fecharModal()">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        <img id="imgModal" class="modal-content" alt="Visualização ampliada">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

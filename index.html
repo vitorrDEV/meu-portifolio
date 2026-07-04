@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Portfólio de Vitor Mendes - Desenvolvedor Front-End e estudante de Engenharia de Software.">
+    <meta name="keywords" content="Portfólio, HTML, CSS, JavaScript, Engenharia de Software">
+    <meta name="author" content="Vitor Mendes">
+
+    <title>Portfólio | Vitor Mendes</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' fill='white' text-anchor='middle'%3EVM%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+
+        <a href="index.html" class="logo">
+            <span class="marca">VM</span>
+            <span class="nome">Vitor Mendes</span>
+        </a>
+
+        <nav id="menu">
+            <a href="index.html" class="ativo">Home</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+
+        <button id="menuMobile" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="texto">
+
+            <span class="eyebrow"><span class="ponto"></span> Disponível para estágio</span>
+
+            <h1>Olá, eu sou <span>Vitor Mendes</span></h1>
+
+            <h3>Estudante de Engenharia de Software</h3>
+
+            <p>
+                Sou apaixonado por tecnologia e desenvolvimento de software.
+                Atualmente estudo Java, JavaScript, HTML, CSS, Power BI e Banco de Dados.
+            </p>
+
+            <div class="hero-acoes">
+                <a href="projetos.html" class="botao">Ver Projetos</a>
+                <a href="contato.html" class="botao-secundario">Falar comigo</a>
+            </div>
+
+        </div>
+
+        <div class="imagem">
+            <img src="img/ftVitor.jpeg" alt="Foto de Vitor Mendes" style="border-radius:50%;max-width:320px;box-shadow:var(--sombra-lg);">
+        </div>
+
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="habilidades">
+
+        <div class="cabecalho-secao">
+            <span class="eyebrow">Stack</span>
+            <h2>Minhas Tecnologias</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Estruturação de páginas web.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Layouts modernos e responsivos.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Interatividade e dinamismo.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+                <p>Desenvolvimento Back-End.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section class="resumo">
+        <h2>Quem Sou</h2>
+        <p>
+            Sou estudante de Engenharia de Software na Unicesumar,
+            formado em Eletromecânica e Técnico em Informática.
+            Busco constantemente novos conhecimentos em desenvolvimento
+            web, programação e análise de dados.
+        </p>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 — Desenvolvido por <strong>Vitor Mendes</strong></p>
+    </footer>
+
+    <!-- BOTÃO TOPO -->
+    <button id="topo" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

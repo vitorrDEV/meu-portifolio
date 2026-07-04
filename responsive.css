@@ -1,0 +1,167 @@
+/* ==========================================================
+   RESPONSIVIDADE — mobile-first / breakpoints únicos
+   ========================================================== */
+
+/* ---------- Tablets (≤ 992px) ---------- */
+@media screen and (max-width: 992px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 5%;
+        gap: 44px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-acoes {
+        justify-content: center;
+    }
+
+    .texto h1 {
+        font-size: 42px;
+    }
+
+    .texto h3 {
+        font-size: 21px;
+    }
+
+    .codigo-card {
+        max-width: 380px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------- Celulares (≤ 768px) ---------- */
+@media screen and (max-width: 768px) {
+    :root {
+        --espaco-secao: 64px;
+    }
+
+    #menuMobile {
+        display: flex;
+    }
+
+    nav#menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        background: var(--surface);
+        padding: 16px;
+        margin: 0 4%;
+        width: 92%;
+        border-radius: var(--raio-sm);
+        box-shadow: var(--sombra);
+        border: 1px solid var(--linha);
+    }
+
+    nav#menu.ativo {
+        display: flex;
+    }
+
+    nav#menu a {
+        text-align: center;
+        padding: 14px;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .texto h1 {
+        font-size: 34px;
+    }
+
+    .texto h3 {
+        font-size: 19px;
+    }
+
+    .texto p {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .botao,
+    .botao-secundario {
+        width: 100%;
+    }
+
+    .hero-acoes {
+        flex-direction: column;
+    }
+
+    form {
+        padding: 28px 22px;
+    }
+
+    #topo {
+        width: 46px;
+        height: 46px;
+        right: 16px;
+        bottom: 16px;
+    }
+}
+
+/* ---------- Celulares pequenos (≤ 480px) ---------- */
+@media screen and (max-width: 480px) {
+    .logo .nome {
+        font-size: 16px;
+    }
+
+    .texto h1 {
+        font-size: 28px;
+    }
+
+    .texto h3 {
+        font-size: 17px;
+    }
+
+    .texto p {
+        font-size: 15px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 24px 18px;
+    }
+
+    .card i {
+        font-size: 38px;
+    }
+
+    .codigo-card .corpo {
+        font-size: 12.5px;
+        padding: 18px 16px 22px;
+    }
+}
